@@ -1,0 +1,13 @@
+[
+    {
+        "company": "Quinproc LLP",
+        "role": "Firmware Trainee",
+        "duration": "May 2025 - Jun 2025",
+        "points": [
+            "Worked at Quinproc LLP developing medical technology solutions for healthcare devices.",
+            "Programmed ESP32 firmware using ESP-IDF in Embedded C to acquire biological signals from MEMS microphone and EMG sensor at 1-2 kHz.",
+            "Built a Python signal-processing pipeline using FFT and digital filtering achieving 90-95% heartbeat extraction accuracy.",
+            "Validated UDP communication ensuring >99% packet delivery with latency under 10 ms for reliable real-time analysis."
+        ]
+    }
+]

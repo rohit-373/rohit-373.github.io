@@ -1,0 +1,79 @@
+[
+  {
+    "title": "Autonomous Attendance System and Method (Patent Filed)",
+    "images": ["model.jpg", "robot.png", "output.png"],
+    "what": [
+      "An ESP32-based autonomous attendance robot with face recognition and anti-spoofing",
+      "Designed to automate classroom attendance using autonomous navigation and real-time identity verification",
+      "Patent filed under Application No: 202541104446"
+    ],
+    "how": [
+      "Implemented line-following navigation using sensor arrays for autonomous movement",
+      "Integrated a servo-mounted camera system for multi-angle face capture",
+      "Developed facial recognition with anti-spoofing techniques to prevent proxy attendance",
+      "Built real-time image processing and wireless attendance logging using ESP32 firmware"
+    ],
+    "results": [
+      "Successfully automated attendance collection without manual intervention",
+      "Improved attendance reliability through secure face verification",
+      "Enabled real-time monitoring and cloud-based attendance management",
+      "Filed an Indian patent for the complete attendance automation system and methodology"
+    ]
+  },
+  {
+    "title": "Stress Level Detector",
+    "images": ["model.jpg", "circuit.png", "output.jpg"],
+    "what": [
+      "A muscle-stress detection system using Arduino and analog sensors",
+      "Processes biofeedback signals to quantify stress levels"
+    ],
+    "how": [
+      "Captured multiple sensor readings and applied averaging",
+      "Implemented signal processing in C/C++",
+      "Designed a real-time LED bar visualization"
+    ],
+    "results": [
+      "Achieved reliable stress detection",
+      "Improved signal clarity by reducing noise",
+      "Enabled real-time monitoring"
+    ],
+    "link": "https://github.com/rohit-373/Stress_Level_Detector"
+  },
+  {
+    "title": "Wearable Posture Detector System",
+    "images": ["model.png", "circuit.png", "output.png"],
+    "what": [
+      "A wearable posture-monitoring device using an accelerometer and flex sensor",
+      "Designed to continuously detect poor posture in real time"
+    ],
+    "how": [
+      "Developed sensor-fusion logic using calibrated thresholding",
+      "Integrated multiple sensor inputs for improved accuracy",
+      "Implemented ESP32 firmware in C/C++ for real-time processing"
+    ],
+    "results": [
+      "Achieved ~96% posture detection accuracy",
+      "Triggered vibration alerts within 3 seconds of poor posture",
+      "Delivered a compact and reliable wearable monitoring system"
+    ],
+    "link": "https://github.com/rohit-373/Wearable_Posture_Detector_System"
+  },
+  {
+    "title": "2-bit Multiplier",
+    "images": ["model.jpg", "circuit.png", "output.png"],
+    "what": [
+      "A 2-bit binary multiplier built using basic logic gates",
+      "Demonstrates digital arithmetic using combinational circuits"
+    ],
+    "how": [
+      "Generated partial products using AND gates",
+      "Combined outputs using XOR and half-adder logic",
+      "Verified correctness through truth table analysis"
+    ],
+    "results": [
+      "Successfully produced correct multiplication outputs",
+      "Validated design through hardware implementation",
+      "Demonstrated real-time operation using LEDs and switches"
+    ]
+  }
+]

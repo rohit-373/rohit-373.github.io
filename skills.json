@@ -1,0 +1,51 @@
+[
+  {
+    "category": "Languages",
+    "skills": [
+      "C",
+      "C++",
+      "Python",
+      "Verilog",
+      "Rust",
+      "MATLAB"
+    ]
+  },
+  {
+    "category": "Embedded & Hardware",
+    "skills": [
+      "ESP32",
+      "STM32",
+      "ARM Cortex-M0 (nRF51822)",
+      "Arduino",
+      "ESP-IDF",
+      "RTOS",
+      "UART",
+      "I2C",
+      "SPI",
+      "UDP",
+      "Signal Processing"
+    ]
+  },
+  {
+    "category": "Tools & Design",
+    "skills": [
+      "Cadence Virtuoso",
+      "LTspice",
+      "Keil uVision",
+      "Git",
+      "Fritzing"
+    ]
+  },
+  {
+    "category": "Laboratory",
+    "skills": [
+      "Oscilloscope",
+      "Multimeter",
+      "Function Generator",
+      "Power Supply",
+      "Breadboarding",
+      "Soldering",
+      "Troubleshooting"
+    ]
+  }
+]
