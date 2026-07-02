@@ -1,5 +1,16 @@
 [
     {
+        "company": "Struent Semiconductors Pvt. Ltd.",
+        "role": "RTL Design Trainee",
+        "duration": "May 2026 - Jun 2026",
+        "points": [
+            "Worked at Struent Semiconductors, an ASIC and semiconductor design company, contributing to digital IC design and physical implementation workflows.",
+            "Designed and verified 20+ combinational and sequential digital circuits in Verilog HDL, including logic gates, multiplexers, decoders, encoders, adders, subtractors, counters, shift registers, and FSMs.",
+            "Developed 20+ Verilog testbenches for functional verification using simulation and waveform analysis, validating RTL functionality across multiple digital designs.",
+            "Executed the complete RTL-to-GDSII ASIC flow using Yosys, OpenROAD, Magic VLSI, and KLayout, performing synthesis, floorplanning, placement, clock tree synthesis, routing, DRC, and GDSII generation."
+        ]
+    },
+    {
         "company": "Quinproc LLP",
         "role": "Firmware Trainee",
         "duration": "May 2025 - Jun 2025",

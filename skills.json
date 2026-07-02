@@ -7,7 +7,8 @@
       "Python",
       "Verilog",
       "Rust",
-      "MATLAB"
+      "MATLAB",
+      "Tcl"
     ]
   },
   {
@@ -27,9 +28,34 @@
     ]
   },
   {
+  "category": "VLSI & Digital Design",
+  "skills": [
+      "Verilog HDL",
+      "RTL Design",
+      "Functional Verification",
+      "Testbench Development",
+      "Finite State Machines (FSM)",
+      "Logic Synthesis",
+      "RTL-to-GDSII Flow",
+      "Physical Design",
+      "Floorplanning",
+      "Placement",
+      "Clock Tree Synthesis (CTS)",
+      "Routing",
+      "Design Rule Checking (DRC)",
+      "SKY130"
+    ]
+  },
+  {
     "category": "Tools & Design",
     "skills": [
       "Cadence Virtuoso",
+      "Yosys",
+      "OpenROAD",
+      "Magic VLSI",
+      "KLayout",
+      "ModelSim",
+      "Quartus Prime Lite",
       "LTspice",
       "Keil uVision",
       "Git",
