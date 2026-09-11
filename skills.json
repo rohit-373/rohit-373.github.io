@@ -2,64 +2,52 @@
   {
     "category": "Languages",
     "skills": [
-      "C",
+      "Embedded C",
       "C++",
       "Python",
-      "Verilog",
-      "Rust",
+      "Verilog HDL",
       "MATLAB",
       "Tcl"
     ]
   },
   {
-    "category": "Embedded & Hardware",
+    "category": "Embedded Systems",
     "skills": [
       "ESP32",
-      "STM32",
-      "ARM Cortex-M0 (nRF51822)",
-      "Arduino",
+      "ARM Cortex-M (STM32)",
+      "AVR",
       "ESP-IDF",
-      "RTOS",
+      "FreeRTOS"
+    ]
+  },
+  {
+    "category": "Digital Design",
+    "skills": [
+      "RTL Design",
+      "Testbench Development",
+      "Functional Verification",
+      "Finite State Machines (FSM)",
+      "Logic Synthesis"
+    ]
+  },
+  {
+    "category": "Protocols",
+    "skills": [
       "UART",
       "I2C",
-      "SPI",
-      "UDP",
-      "Signal Processing"
+      "TCP/UDP"
     ]
   },
   {
-  "category": "VLSI & Digital Design",
-  "skills": [
-      "Verilog HDL",
-      "RTL Design",
-      "Functional Verification",
-      "Testbench Development",
-      "Finite State Machines (FSM)",
-      "Logic Synthesis",
-      "RTL-to-GDSII Flow",
-      "Physical Design",
-      "Floorplanning",
-      "Placement",
-      "Clock Tree Synthesis (CTS)",
-      "Routing",
-      "Design Rule Checking (DRC)",
-      "SKY130"
-    ]
-  },
-  {
-    "category": "Tools & Design",
+    "category": "Tools",
     "skills": [
-      "Cadence Virtuoso",
-      "Yosys",
-      "OpenROAD",
-      "Magic VLSI",
-      "KLayout",
-      "ModelSim",
+      "Git",
       "Quartus Prime Lite",
+      "ModelSim",
+      "Yosys",
       "LTspice",
       "Keil uVision",
-      "Git",
-      "Fritzing"
+      "Code Composer Studio"
     ]
   },
   {
@@ -68,10 +56,8 @@
       "Oscilloscope",
       "Multimeter",
       "Function Generator",
-      "Power Supply",
-      "Breadboarding",
       "Soldering",
-      "Troubleshooting"
+      "Breadboarding"
     ]
   }
 ]
