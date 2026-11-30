@@ -1,5 +1,43 @@
 [
   {
+    "title": "Portable Rehab",
+    "images": ["architecture.png", "prototype_hardware.png", "app_and_results.png"],
+    "what": [
+      "A smart calf-worn muscle stimulation (EMS) wearable and seat cushion for prolonged sitting",
+      "Combines an ESP32 controller, ESP32-C3 smart cushion, and Flutter mobile app",
+      "Automates muscle stimulation based on live sitting posture, leg movement, and heart rate"
+    ],
+    "how": [
+      "Used an IMU and heart-rate sensor on the calf to trigger optocoupler-isolated EMS pulses",
+      "Built a 4-load-cell seat cushion to detect sitting posture and left-right leaning",
+      "Connected boards via ESP-NOW and BLE with FreeRTOS state machines and emergency kill switches"
+    ],
+    "results": [
+      "Classified 20/20 sitting postures accurately with zero false movement alarms while still",
+      "Activated stimulation in 2.55 s and shut down within 0.6 s on leg movement or kill switch",
+      "Enabled live waveform monitoring, sensor calibration, and safety re-arming via the mobile app"
+    ]
+  },
+  {
+    "title": "Physiotherapy Monitoring System and Method Thereof (Patent Filed)",
+    "images": ["system_architecture.png", "anomaly_pipeline.png", "patent_status.png"],
+    "what": [
+      "An adaptive physiotherapy exercise monitoring system that evaluates movement quality in real time",
+      "Builds a patient-specific baseline during each session without needing pre-trained models or fixed thresholds",
+      "Patent filed under Complete Application No: 202641129676"
+    ],
+    "how": [
+      "Captured limb motion data with inertial sensors and segmented it into individual repetitions",
+      "Fitted an on-the-fly time-series model to preceding repetitions to predict expected motion intervals",
+      "Detected and filtered out corrupted or incomplete repetitions outside the interval before scoring motion quality"
+    ],
+    "results": [
+      "Prevented single-repetition errors from distorting overall session movement statistics",
+      "Enabled real-time, personalized exercise feedback without cameras or privacy concerns",
+      "Filed a Complete Indian Patent Specification (App. No. 202641129676) for the system and method"
+    ]
+  },
+  {
     "title": "Autonomous Attendance System and Method (Patent Filed)",
     "images": ["model.jpg", "robot.png", "output.png"],
     "what": [

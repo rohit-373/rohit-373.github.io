@@ -17,7 +17,8 @@
       "ARM Cortex-M (STM32)",
       "AVR",
       "ESP-IDF",
-      "FreeRTOS"
+      "FreeRTOS",
+      "NVS"
     ]
   },
   {
@@ -35,7 +36,9 @@
     "skills": [
       "UART",
       "I2C",
-      "TCP/UDP"
+      "TCP/UDP",
+      "ESP-NOW",
+      "BLE (GATT)"
     ]
   },
   {
@@ -51,7 +54,7 @@
     ]
   },
   {
-    "category": "Laboratory",
+    "category": "Lab Skills",
     "skills": [
       "Oscilloscope",
       "Multimeter",
