@@ -117,7 +117,7 @@
 <!-- SKILLS -->
 <section id="skills" class="container mt-5">
     <h2>Skills</h2>
-    
+
     <div id="skills-container"></div>
 </section>
 
@@ -125,9 +125,12 @@
 
     <div class="footer-content">
 
-        <p>
-            © 2026 Rohit Elamurugan
-        </p>
+        <p>&copy; <span id="year">2026</span> Designed &amp; built by Rohit Elamurugan</p>
+
+        <script>
+        document.getElementById("year").textContent = new Date().getFullYear();
+        </script>
+
 
         <div class="footer-icons">
 
