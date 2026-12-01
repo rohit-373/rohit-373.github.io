@@ -1,0 +1,24 @@
+[
+    {
+        "company": "Struent Semiconductors Pvt. Ltd.",
+        "role": "RTL Design Trainee",
+        "duration": "May 2026 - Jun 2026",
+        "points": [
+            "Worked at Struent Semiconductors, an ASIC and semiconductor design company, contributing to digital IC design and physical implementation workflows.",
+            "Designed and verified 20+ combinational and sequential digital circuits in Verilog HDL, including logic gates, multiplexers, decoders, encoders, adders, subtractors, counters, shift registers, and FSMs.",
+            "Developed 20+ Verilog testbenches for functional verification using simulation and waveform analysis, validating RTL functionality across multiple digital designs.",
+            "Executed the complete RTL-to-GDSII ASIC flow using Yosys, OpenROAD, Magic VLSI, and KLayout, performing synthesis, floorplanning, placement, clock tree synthesis, routing, DRC, and GDSII generation."
+        ]
+    },
+    {
+        "company": "Quinproc LLP",
+        "role": "Firmware Trainee",
+        "duration": "May 2025 - Jun 2025",
+        "points": [
+            "Worked at Quinproc LLP developing medical technology solutions for healthcare devices.",
+            "Programmed ESP32 firmware using ESP-IDF in Embedded C to acquire biological signals from MEMS microphone and EMG sensor at 1-2 kHz.",
+            "Built a Python signal-processing pipeline using FFT and digital filtering achieving 90-95% heartbeat extraction accuracy.",
+            "Validated UDP communication ensuring >99% packet delivery with latency under 10 ms for reliable real-time analysis."
+        ]
+    }
+]

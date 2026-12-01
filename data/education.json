@@ -1,0 +1,22 @@
+[
+    {
+        "institution": "Vellore Institute of Technology",
+        "degree": "B.Tech in Electronics and Computer Engineering",
+        "duration": "Aug 2023 - Present",
+        "details": [
+            "Current CGPA: 9.39/10.",
+            "Relevant coursework includes VLSI System Design, Embedded C Programming, Microprocessors and Microcontrollers, Computer Architecture and Organization, Operating Systems, Signal Processing",
+            "Focused on Embedded Systems, Firmware Development, and Digital IC Design through academic and project-based work."
+        ]
+    },
+    {
+        "institution": "Bala Vidya Mandir Senior Secondary School",
+        "degree": "Physics, Chemistry and Mathematics",
+        "duration": "Jun 2009 - May 2023",
+        "details": [
+            "Class 12 Score: 91.8%.",
+            "Class 10 Score: 91.4%.",
+            "Recipient of the R. Ramanujam Iyengar and Varsha S. Mehta Memorial Endowment Awards for excellence in Computer Science."
+        ]
+    }
+]

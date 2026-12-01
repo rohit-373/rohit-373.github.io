@@ -1,0 +1,20 @@
+[
+  {
+    "title": "Physiotherapy Monitoring System and Method Thereof",
+    "venue": "Indian Patent Application No. 202641129676",
+    "status": "Patent Filed • 2026",
+    "details": [
+      "Real-time IMU-based physiotherapy monitor that builds session-adaptive time-series baselines without pre-trained models.",
+      "Filters anomalous or incomplete repetitions outside predicted intervals before scoring exercise quality."
+    ]
+  },
+  {
+    "title": "Autonomous Attendance System and Method",
+    "venue": "Indian Patent Application No. 202541104446",
+    "status": "Patent Filed • 2025",
+    "details": [
+      "ESP32-based autonomous line-following robot with servo-mounted camera for multi-angle face capture.",
+      "Implements real-time facial recognition with anti-spoofing and wireless cloud attendance logging."
+    ]
+  }
+]

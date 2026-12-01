@@ -1,0 +1,64 @@
+[
+  {
+    "category": "Languages",
+    "skills": [
+      "Embedded C",
+      "C++",
+      "Python",
+      "Verilog HDL",
+      "MATLAB",
+      "Tcl"
+    ]
+  },
+  {
+    "category": "Embedded Systems",
+    "skills": [
+      "ESP32",
+      "ARM Cortex-M (STM32)",
+      "AVR",
+      "ESP-IDF",
+      "FreeRTOS",
+      "NVS"
+    ]
+  },
+  {
+    "category": "Digital Design",
+    "skills": [
+      "RTL Design",
+      "Verification",
+      "FSM Design",
+      "Logic Synthesis"
+    ]
+  },
+  {
+    "category": "Protocols",
+    "skills": [
+      "UART",
+      "I2C",
+      "TCP/UDP",
+      "ESP-NOW",
+      "BLE (GATT)"
+    ]
+  },
+  {
+    "category": "Tools",
+    "skills": [
+      "Git",
+      "Quartus Prime Lite",
+      "ModelSim",
+      "LTspice",
+      "Keil uVision",
+      "Code Composer Studio"
+    ]
+  },
+  {
+    "category": "Lab Skills",
+    "skills": [
+      "Oscilloscope",
+      "Multimeter",
+      "Function Generator",
+      "Soldering",
+      "Breadboarding"
+    ]
+  }
+]

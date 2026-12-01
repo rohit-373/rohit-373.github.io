@@ -1,0 +1,77 @@
+[
+  {
+    "title": "Portable Rehab",
+    "images": ["architecture.png", "prototype_hardware.png", "app_and_results.png"],
+    "what": [
+      "A smart calf-worn muscle stimulation (EMS) wearable and seat cushion for prolonged sitting",
+      "Combines an ESP32 controller, ESP32-C3 smart cushion, and Flutter mobile app",
+      "Automates muscle stimulation based on live sitting posture, leg movement, and heart rate"
+    ],
+    "how": [
+      "Used an IMU and heart-rate sensor on the calf to trigger optocoupler-isolated EMS pulses",
+      "Built a 4-load-cell seat cushion to detect sitting posture and left-right leaning",
+      "Connected boards via ESP-NOW and BLE with FreeRTOS state machines and emergency kill switches"
+    ],
+    "results": [
+      "Classified 20/20 sitting postures accurately with zero false movement alarms while still",
+      "Activated stimulation in 2.55 s and shut down within 0.6 s on leg movement or kill switch",
+      "Enabled live waveform monitoring, sensor calibration, and safety re-arming via the mobile app"
+    ]
+  },
+  {
+    "title": "Stress Level Detector",
+    "images": ["model.jpg", "circuit.png", "output.jpg"],
+    "what": [
+      "A muscle-stress detection system using Arduino and analog sensors",
+      "Processes biofeedback signals to quantify stress levels"
+    ],
+    "how": [
+      "Captured multiple sensor readings and applied averaging",
+      "Implemented signal processing in C/C++",
+      "Designed a real-time LED bar visualization"
+    ],
+    "results": [
+      "Achieved reliable stress detection",
+      "Improved signal clarity by reducing noise",
+      "Enabled real-time monitoring"
+    ],
+    "link": "https://github.com/rohit-373/Stress_Level_Detector"
+  },
+  {
+    "title": "Wearable Posture Detector System",
+    "images": ["model.png", "circuit.png", "output.png"],
+    "what": [
+      "A wearable posture-monitoring device using an accelerometer and flex sensor",
+      "Designed to continuously detect poor posture in real time"
+    ],
+    "how": [
+      "Developed sensor-fusion logic using calibrated thresholding",
+      "Integrated multiple sensor inputs for improved accuracy",
+      "Implemented ESP32 firmware in C/C++ for real-time processing"
+    ],
+    "results": [
+      "Achieved ~96% posture detection accuracy",
+      "Triggered vibration alerts within 3 seconds of poor posture",
+      "Delivered a compact and reliable wearable monitoring system"
+    ],
+    "link": "https://github.com/rohit-373/Wearable_Posture_Detector_System"
+  },
+  {
+    "title": "2-bit Multiplier",
+    "images": ["model.jpg", "circuit.png", "output.png"],
+    "what": [
+      "A 2-bit binary multiplier built using basic logic gates",
+      "Demonstrates digital arithmetic using combinational circuits"
+    ],
+    "how": [
+      "Generated partial products using AND gates",
+      "Combined outputs using XOR and half-adder logic",
+      "Verified correctness through truth table analysis"
+    ],
+    "results": [
+      "Successfully produced correct multiplication outputs",
+      "Validated design through hardware implementation",
+      "Demonstrated real-time operation using LEDs and switches"
+    ]
+  }
+]
